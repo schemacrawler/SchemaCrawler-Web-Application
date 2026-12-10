@@ -1,7 +1,7 @@
 # ========================================================================
 # SchemaCrawler
 # http://www.schemacrawler.com
-# Copyright (c) 2000-2026, Sualeh Fatehi <sualeh@hotmail.com>.
+# Copyright (c) 2000-2027, Sualeh Fatehi <sualeh@hotmail.com>.
 # All rights reserved.
 # ------------------------------------------------------------------------
 #
@@ -26,8 +26,8 @@
 
 FROM eclipse-temurin:25-jdk-alpine
 
-ARG SCHEMACRAWLER_VERSION=18.0.4
-ARG SCHEMACRAWLER_WEBAPP_VERSION=18.0.4-3
+ARG SCHEMACRAWLER_VERSION=18.0.5
+ARG SCHEMACRAWLER_WEBAPP_VERSION=18.0.5-3
 
 LABEL \
   "maintainer"="Sualeh Fatehi <sualeh@hotmail.com>" \
