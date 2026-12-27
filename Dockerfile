@@ -26,8 +26,8 @@
 
 FROM eclipse-temurin:25-jdk-alpine
 
-ARG SCHEMACRAWLER_VERSION=18.1.0
-ARG SCHEMACRAWLER_WEBAPP_VERSION=18.1.0-3
+ARG SCHEMACRAWLER_VERSION=18.1.1
+ARG SCHEMACRAWLER_WEBAPP_VERSION=18.1.1-1
 
 LABEL \
   "maintainer"="Sualeh Fatehi <sualeh@hotmail.com>" \
@@ -37,7 +37,7 @@ LABEL \
   "org.opencontainers.image.url"="https://www.schemacrawler.com/" \
   "org.opencontainers.image.source"="https://github.com/schemacrawler/SchemaCrawler-Web-Application" \
   "org.opencontainers.image.vendor"="SchemaCrawler" \
-  "org.opencontainers.image.license"="(GPL-3.0 OR OR LGPL-3.0+ EPL-1.0)"
+  "org.opencontainers.image.licenses"="EPL-2.0 OR LGPL-3.0-only"
 
 
 # Install Graphviz as root user
